@@ -1,0 +1,9 @@
+{
+  "P1234": {
+    "name": "Capt. John Smith",
+    "password": "jetstar1",
+    "schedule": [
+      { "flight": "JQ101", "date": "2025-11-10", "dep": "SYD", "arr": "MEL" }
+    ]
+  }
+}

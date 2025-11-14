@@ -1,0 +1,9 @@
+jetstar-fullstack/
+│
+├─ public/
+│   ├─ index.html
+│   ├─ styles.css
+│
+├─ server.js
+├─ pilots.json
+└─ package.json

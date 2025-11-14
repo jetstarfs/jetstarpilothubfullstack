@@ -1,0 +1,69 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+#loginBox, #dashboard, #adminPanel, #calendarContainer, #calendarView {
+  margin: 20px auto;
+  padding: 20px;
+  width: 350px;
+  background: #222;
+  border-radius: 12px;
+  display: none;
+}
+
+#loginBox { display: block; }
+
+.flight-card {
+  background: #333;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+#calendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+}
+
+.cell {
+  background: #222;
+  padding: 10px;
+  height: 70px;
+  border-radius: 6px;
+  position: relative;
+}
+
+.flight-tag {
+  background: orange;
+  padding: 3px;
+  margin-top: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#flightPopup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+#settingsCog {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  cursor: pointer;
+  font-size: 30px;
+}
